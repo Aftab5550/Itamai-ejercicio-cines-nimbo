@@ -1,0 +1,18 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #222; background: #fafafa; }
+main { max-width: 860px; margin: 0 auto; padding: 16px; }
+footer { max-width: 860px; margin: 24px auto; padding: 0 16px; color: #888; font-size: 13px; }
+.barra { background: #3b2a6b; color: #fff; padding: 10px 16px; }
+.barra-nueva { background: #0f6f6a; }
+.marca { font-weight: 700; margin-right: 8px; }
+.seccion { opacity: 0.8; }
+.migas a { color: #3b2a6b; font-size: 14px; }
+.fecha { color: #555; }
+table { border-collapse: collapse; margin: 8px 0 16px; background: #fff; }
+th, td { border: 1px solid #ddd; padding: 4px 10px; text-align: left; }
+.resumen td, .sesiones td:nth-child(3), .sesiones td:nth-child(4) { text-align: right; }
+.indice td { text-align: center; }
+.cancelada { color: #b00020; }
+.tarjetas { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 16px; }
+.tarjeta { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px 14px; min-width: 160px; }
+.tarjeta .etiqueta { display: block; color: #555; font-size: 13px; }
+.tarjeta strong { font-size: 20px; }

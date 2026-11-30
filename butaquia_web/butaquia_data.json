@@ -1,0 +1,7701 @@
+{
+ "cines": {
+  "BQ-1041": {
+   "nombre": "Nimbo Centro",
+   "panel": 1,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:30",
+      "sala": 5,
+      "entradas": 23,
+      "importe_cent": 19620,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 1,
+      "entradas": 49,
+      "importe_cent": 42440,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 3,
+      "entradas": 38,
+      "importe_cent": 32540,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 4,
+      "entradas": 42,
+      "importe_cent": 35560,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 6,
+      "entradas": 22,
+      "importe_cent": 18920,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 7,
+      "entradas": 28,
+      "importe_cent": 23780,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 2,
+      "entradas": 47,
+      "importe_cent": 40820,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 8,
+      "entradas": 28,
+      "importe_cent": 24000,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 6,
+      "entradas": 31,
+      "importe_cent": 26320,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 2,
+      "entradas": 73,
+      "importe_cent": 63640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 4,
+      "entradas": 37,
+      "importe_cent": 32280,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 8,
+      "entradas": 65,
+      "importe_cent": 55400,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 1,
+      "entradas": 40,
+      "importe_cent": 35040,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 7,
+      "entradas": 72,
+      "importe_cent": 62060,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 5,
+      "entradas": 64,
+      "importe_cent": 55580,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 3,
+      "entradas": 65,
+      "importe_cent": 55620,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:30",
+      "sala": 4,
+      "entradas": 80,
+      "importe_cent": 39200,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 5,
+      "entradas": 70,
+      "importe_cent": 34300,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 2,
+      "entradas": 93,
+      "importe_cent": 45570,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 1,
+      "entradas": 50,
+      "importe_cent": 24500,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 7,
+      "entradas": 67,
+      "importe_cent": 32830,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 8,
+      "entradas": 101,
+      "importe_cent": 49490,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 3,
+      "entradas": 59,
+      "importe_cent": 28910,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 6,
+      "entradas": 107,
+      "importe_cent": 52430,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 3,
+      "entradas": 85,
+      "importe_cent": 41650,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 7,
+      "entradas": 98,
+      "importe_cent": 48020,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 97,
+      "importe_cent": 47530,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 6,
+      "entradas": 104,
+      "importe_cent": 50960,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 8,
+      "entradas": 88,
+      "importe_cent": 43120,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 64,
+      "importe_cent": 31360,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 4,
+      "entradas": 89,
+      "importe_cent": 43610,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 5,
+      "entradas": 85,
+      "importe_cent": 41650,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "17:15",
+      "sala": 7,
+      "entradas": 50,
+      "importe_cent": 43800,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 4,
+      "entradas": 45,
+      "importe_cent": 38980,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 5,
+      "entradas": 36,
+      "importe_cent": 30920,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 2,
+      "entradas": 40,
+      "importe_cent": 34820,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 8,
+      "entradas": 24,
+      "importe_cent": 20540,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 1,
+      "entradas": 46,
+      "importe_cent": 39240,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 3,
+      "entradas": 35,
+      "importe_cent": 29560,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 6,
+      "entradas": 43,
+      "importe_cent": 36480,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 5,
+      "entradas": 59,
+      "importe_cent": 51420,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 3,
+      "entradas": 37,
+      "importe_cent": 31620,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 4,
+      "entradas": 75,
+      "importe_cent": 65260,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 6,
+      "entradas": 80,
+      "importe_cent": 68980,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 2,
+      "entradas": 40,
+      "importe_cent": 34820,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 7,
+      "entradas": 73,
+      "importe_cent": 63860,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 1,
+      "entradas": 56,
+      "importe_cent": 47340,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 8,
+      "entradas": 51,
+      "importe_cent": 44280,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:35",
+      "sala": 8,
+      "entradas": 60,
+      "importe_cent": 52120,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 1,
+      "entradas": 44,
+      "importe_cent": 38060,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 5,
+      "entradas": 49,
+      "importe_cent": 42440,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 7,
+      "entradas": 50,
+      "importe_cent": 43140,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 3,
+      "entradas": 67,
+      "importe_cent": 58560,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 4,
+      "entradas": 54,
+      "importe_cent": 46380,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 6,
+      "entradas": 27,
+      "importe_cent": 23080,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 2,
+      "entradas": 34,
+      "importe_cent": 29520,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 1,
+      "entradas": 54,
+      "importe_cent": 46380,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 2,
+      "entradas": 58,
+      "importe_cent": 50280,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 6,
+      "entradas": 81,
+      "importe_cent": 69460,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 8,
+      "entradas": 90,
+      "importe_cent": 75980,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 3,
+      "entradas": 52,
+      "importe_cent": 44320,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 5,
+      "entradas": 76,
+      "importe_cent": 65300,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 7,
+      "entradas": 47,
+      "importe_cent": 40380,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 4,
+      "entradas": 86,
+      "importe_cent": 73620,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:10",
+      "sala": 1,
+      "entradas": 60,
+      "importe_cent": 51020,
+      "cancelada": false
+     },
+     {
+      "hora": "16:10",
+      "sala": 4,
+      "entradas": 40,
+      "importe_cent": 34380,
+      "cancelada": false
+     },
+     {
+      "hora": "16:15",
+      "sala": 5,
+      "entradas": 72,
+      "importe_cent": 62280,
+      "cancelada": false
+     },
+     {
+      "hora": "16:15",
+      "sala": 8,
+      "entradas": 68,
+      "importe_cent": 57720,
+      "cancelada": false
+     },
+     {
+      "hora": "16:20",
+      "sala": 6,
+      "entradas": 32,
+      "importe_cent": 27900,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 3,
+      "entradas": 35,
+      "importe_cent": 29780,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 2,
+      "entradas": 31,
+      "importe_cent": 26980,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 7,
+      "entradas": 32,
+      "importe_cent": 27900,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 8,
+      "entradas": 81,
+      "importe_cent": 70340,
+      "cancelada": false
+     },
+     {
+      "hora": "18:50",
+      "sala": 5,
+      "entradas": 69,
+      "importe_cent": 59520,
+      "cancelada": false
+     },
+     {
+      "hora": "18:50",
+      "sala": 7,
+      "entradas": 85,
+      "importe_cent": 72700,
+      "cancelada": false
+     },
+     {
+      "hora": "18:55",
+      "sala": 1,
+      "entradas": 51,
+      "importe_cent": 44720,
+      "cancelada": false
+     },
+     {
+      "hora": "19:00",
+      "sala": 2,
+      "entradas": 45,
+      "importe_cent": 39200,
+      "cancelada": false
+     },
+     {
+      "hora": "19:10",
+      "sala": 3,
+      "entradas": 69,
+      "importe_cent": 59740,
+      "cancelada": false
+     },
+     {
+      "hora": "19:20",
+      "sala": 4,
+      "entradas": 60,
+      "importe_cent": 52340,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 6,
+      "entradas": 40,
+      "importe_cent": 34820,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 1,
+      "entradas": 56,
+      "importe_cent": 49100,
+      "cancelada": false
+     },
+     {
+      "hora": "21:05",
+      "sala": 6,
+      "entradas": 88,
+      "importe_cent": 75680,
+      "cancelada": false
+     },
+     {
+      "hora": "21:10",
+      "sala": 5,
+      "entradas": 58,
+      "importe_cent": 49620,
+      "cancelada": false
+     },
+     {
+      "hora": "21:20",
+      "sala": 2,
+      "entradas": 49,
+      "importe_cent": 42880,
+      "cancelada": false
+     },
+     {
+      "hora": "21:20",
+      "sala": 8,
+      "entradas": 94,
+      "importe_cent": 82080,
+      "cancelada": false
+     },
+     {
+      "hora": "21:50",
+      "sala": 4,
+      "entradas": 104,
+      "importe_cent": 89080,
+      "cancelada": false
+     },
+     {
+      "hora": "21:50",
+      "sala": 7,
+      "entradas": 59,
+      "importe_cent": 50320,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 3,
+      "entradas": 64,
+      "importe_cent": 55140,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:05",
+      "sala": 5,
+      "entradas": 64,
+      "importe_cent": 54260,
+      "cancelada": false
+     },
+     {
+      "hora": "12:05",
+      "sala": 6,
+      "entradas": 98,
+      "importe_cent": 84660,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 1,
+      "entradas": 75,
+      "importe_cent": 65480,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 3,
+      "entradas": 112,
+      "importe_cent": 97760,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 8,
+      "entradas": 97,
+      "importe_cent": 84840,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 44280,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 4,
+      "entradas": 66,
+      "importe_cent": 56760,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 7,
+      "entradas": 67,
+      "importe_cent": 56800,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 4,
+      "entradas": 94,
+      "importe_cent": 80540,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 2,
+      "entradas": 74,
+      "importe_cent": 64120,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 7,
+      "entradas": 68,
+      "importe_cent": 58820,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 8,
+      "entradas": 92,
+      "importe_cent": 77820,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 5,
+      "entradas": 73,
+      "importe_cent": 63420,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 83,
+      "importe_cent": 71300,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 6,
+      "entradas": 45,
+      "importe_cent": 38760,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 3,
+      "entradas": 64,
+      "importe_cent": 55140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 7,
+      "entradas": 73,
+      "importe_cent": 63420,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 2,
+      "entradas": 81,
+      "importe_cent": 69460,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 6,
+      "entradas": 85,
+      "importe_cent": 73140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 5,
+      "entradas": 108,
+      "importe_cent": 91660,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 4,
+      "entradas": 138,
+      "importe_cent": 119040,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 1,
+      "entradas": 63,
+      "importe_cent": 54000,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 3,
+      "entradas": 61,
+      "importe_cent": 53480,
+      "cancelada": false
+     },
+     {
+      "hora": "20:55",
+      "sala": 8,
+      "entradas": 59,
+      "importe_cent": 50100,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:00",
+      "sala": 7,
+      "entradas": 79,
+      "importe_cent": 67180,
+      "cancelada": false
+     },
+     {
+      "hora": "12:05",
+      "sala": 2,
+      "entradas": 80,
+      "importe_cent": 69420,
+      "cancelada": false
+     },
+     {
+      "hora": "12:10",
+      "sala": 8,
+      "entradas": 54,
+      "importe_cent": 46820,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 5,
+      "entradas": 76,
+      "importe_cent": 65960,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 4,
+      "entradas": 78,
+      "importe_cent": 66260,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 6,
+      "entradas": 33,
+      "importe_cent": 27940,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 1,
+      "entradas": 72,
+      "importe_cent": 62500,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 3,
+      "entradas": 60,
+      "importe_cent": 51900,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 2,
+      "entradas": 81,
+      "importe_cent": 70340,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 1,
+      "entradas": 51,
+      "importe_cent": 43180,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 3,
+      "entradas": 63,
+      "importe_cent": 54000,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 4,
+      "entradas": 33,
+      "importe_cent": 28600,
+      "cancelada": false
+     },
+     {
+      "hora": "17:55",
+      "sala": 5,
+      "entradas": 48,
+      "importe_cent": 41300,
+      "cancelada": false
+     },
+     {
+      "hora": "17:55",
+      "sala": 7,
+      "entradas": 81,
+      "importe_cent": 70120,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 6,
+      "entradas": 113,
+      "importe_cent": 98240,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 8,
+      "entradas": 46,
+      "importe_cent": 39020,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 8,
+      "entradas": 99,
+      "importe_cent": 86020,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 7,
+      "entradas": 85,
+      "importe_cent": 73800,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 4,
+      "entradas": 113,
+      "importe_cent": 95600,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 5,
+      "entradas": 50,
+      "importe_cent": 42920,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 6,
+      "entradas": 61,
+      "importe_cent": 53040,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 3,
+      "entradas": 103,
+      "importe_cent": 90140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 88,
+      "importe_cent": 74360,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 2,
+      "entradas": 90,
+      "importe_cent": 77960,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1187": {
+   "nombre": "Nimbo Puerto",
+   "panel": 1,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:30",
+      "sala": 3,
+      "entradas": 30,
+      "importe_cent": 23740,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 5,
+      "entradas": 39,
+      "importe_cent": 30510,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 6,
+      "entradas": 47,
+      "importe_cent": 36870,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 1,
+      "entradas": 44,
+      "importe_cent": 34320,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 2,
+      "entradas": 42,
+      "importe_cent": 32840,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 4,
+      "entradas": 43,
+      "importe_cent": 34350,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 3,
+      "entradas": 60,
+      "importe_cent": 47480,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 5,
+      "entradas": 64,
+      "importe_cent": 50220,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 29,
+      "importe_cent": 23110,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 4,
+      "entradas": 37,
+      "importe_cent": 28590,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 6,
+      "entradas": 45,
+      "importe_cent": 34950,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 70,
+      "importe_cent": 54660,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:35",
+      "sala": 4,
+      "entradas": 100,
+      "importe_cent": 49000,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 5,
+      "entradas": 55,
+      "importe_cent": 26950,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 2,
+      "entradas": 55,
+      "importe_cent": 26950,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 6,
+      "entradas": 55,
+      "importe_cent": 26950,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 3,
+      "entradas": 83,
+      "importe_cent": 40670,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 1,
+      "entradas": 68,
+      "importe_cent": 33320,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 4,
+      "entradas": 87,
+      "importe_cent": 42630,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 5,
+      "entradas": 140,
+      "importe_cent": 68600,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 6,
+      "entradas": 112,
+      "importe_cent": 54880,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 133,
+      "importe_cent": 65170,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 3,
+      "entradas": 150,
+      "importe_cent": 73500,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 1,
+      "entradas": 95,
+      "importe_cent": 46550,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:30",
+      "sala": 3,
+      "entradas": 43,
+      "importe_cent": 34570,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 5,
+      "entradas": 33,
+      "importe_cent": 26510,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 2,
+      "entradas": 59,
+      "importe_cent": 46850,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 1,
+      "entradas": 51,
+      "importe_cent": 40490,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 4,
+      "entradas": 73,
+      "importe_cent": 57650,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 6,
+      "entradas": 46,
+      "importe_cent": 36020,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 1,
+      "entradas": 40,
+      "importe_cent": 31580,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 40490,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 5,
+      "entradas": 41,
+      "importe_cent": 31990,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 4,
+      "entradas": 46,
+      "importe_cent": 36460,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 3,
+      "entradas": 42,
+      "importe_cent": 33060,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 6,
+      "entradas": 41,
+      "importe_cent": 32210,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:50",
+      "sala": 3,
+      "entradas": 28,
+      "importe_cent": 22260,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 4,
+      "entradas": 37,
+      "importe_cent": 28590,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 2,
+      "entradas": 59,
+      "importe_cent": 46630,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 6,
+      "entradas": 56,
+      "importe_cent": 43420,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 1,
+      "entradas": 62,
+      "importe_cent": 49400,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 5,
+      "entradas": 35,
+      "importe_cent": 27550,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 2,
+      "entradas": 78,
+      "importe_cent": 60800,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 6,
+      "entradas": 67,
+      "importe_cent": 54090,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 5,
+      "entradas": 64,
+      "importe_cent": 49780,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 80,
+      "importe_cent": 62500,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 3,
+      "entradas": 40,
+      "importe_cent": 31140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 4,
+      "entradas": 71,
+      "importe_cent": 56390,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:00",
+      "sala": 3,
+      "entradas": 58,
+      "importe_cent": 46220,
+      "cancelada": false
+     },
+     {
+      "hora": "16:05",
+      "sala": 5,
+      "entradas": 30,
+      "importe_cent": 24180,
+      "cancelada": false
+     },
+     {
+      "hora": "16:15",
+      "sala": 4,
+      "entradas": 61,
+      "importe_cent": 48110,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 1,
+      "entradas": 32,
+      "importe_cent": 24780,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 6,
+      "entradas": 45,
+      "importe_cent": 35390,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 2,
+      "entradas": 48,
+      "importe_cent": 37500,
+      "cancelada": false
+     },
+     {
+      "hora": "18:30",
+      "sala": 6,
+      "entradas": 87,
+      "importe_cent": 68230,
+      "cancelada": false
+     },
+     {
+      "hora": "18:35",
+      "sala": 2,
+      "entradas": 53,
+      "importe_cent": 42630,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 5,
+      "entradas": 47,
+      "importe_cent": 36650,
+      "cancelada": false
+     },
+     {
+      "hora": "19:25",
+      "sala": 1,
+      "entradas": 56,
+      "importe_cent": 43420,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 3,
+      "entradas": 51,
+      "importe_cent": 39830,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 4,
+      "entradas": 48,
+      "importe_cent": 38160,
+      "cancelada": true
+     },
+     {
+      "hora": "21:00",
+      "sala": 1,
+      "entradas": 64,
+      "importe_cent": 50880,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 5,
+      "entradas": 71,
+      "importe_cent": 56390,
+      "cancelada": false
+     },
+     {
+      "hora": "21:05",
+      "sala": 4,
+      "entradas": 36,
+      "importe_cent": 27960,
+      "cancelada": false
+     },
+     {
+      "hora": "21:25",
+      "sala": 2,
+      "entradas": 64,
+      "importe_cent": 50440,
+      "cancelada": false
+     },
+     {
+      "hora": "21:30",
+      "sala": 3,
+      "entradas": 72,
+      "importe_cent": 56360,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 6,
+      "entradas": 70,
+      "importe_cent": 56200,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:05",
+      "sala": 4,
+      "entradas": 66,
+      "importe_cent": 52140,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 1,
+      "entradas": 94,
+      "importe_cent": 73960,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 5,
+      "entradas": 42,
+      "importe_cent": 33720,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 3,
+      "entradas": 52,
+      "importe_cent": 41780,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 6,
+      "entradas": 77,
+      "importe_cent": 59950,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 2,
+      "entradas": 89,
+      "importe_cent": 69050,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 5,
+      "entradas": 47,
+      "importe_cent": 37970,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 2,
+      "entradas": 50,
+      "importe_cent": 40300,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 6,
+      "entradas": 55,
+      "importe_cent": 43230,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 4,
+      "entradas": 63,
+      "importe_cent": 49150,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 42,
+      "importe_cent": 33060,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 3,
+      "entradas": 93,
+      "importe_cent": 72670,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 2,
+      "entradas": 107,
+      "importe_cent": 83470,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 4,
+      "entradas": 84,
+      "importe_cent": 65460,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 66,
+      "importe_cent": 53020,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 6,
+      "entradas": 135,
+      "importe_cent": 107050,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 3,
+      "entradas": 90,
+      "importe_cent": 71660,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 5,
+      "entradas": 121,
+      "importe_cent": 96910,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:05",
+      "sala": 3,
+      "entradas": 56,
+      "importe_cent": 43640,
+      "cancelada": false
+     },
+     {
+      "hora": "12:10",
+      "sala": 1,
+      "entradas": 74,
+      "importe_cent": 59600,
+      "cancelada": false
+     },
+     {
+      "hora": "12:10",
+      "sala": 2,
+      "entradas": 41,
+      "importe_cent": 32650,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 5,
+      "entradas": 78,
+      "importe_cent": 60800,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 6,
+      "entradas": 73,
+      "importe_cent": 57430,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 4,
+      "entradas": 81,
+      "importe_cent": 64890,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 4,
+      "entradas": 82,
+      "importe_cent": 65740,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 5,
+      "entradas": 32,
+      "importe_cent": 25660,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 35,
+      "importe_cent": 27550,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 2,
+      "entradas": 39,
+      "importe_cent": 30950,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 3,
+      "entradas": 44,
+      "importe_cent": 35420,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 6,
+      "entradas": 78,
+      "importe_cent": 61240,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 1,
+      "entradas": 56,
+      "importe_cent": 44520,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 4,
+      "entradas": 109,
+      "importe_cent": 86050,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 2,
+      "entradas": 91,
+      "importe_cent": 72730,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 3,
+      "entradas": 96,
+      "importe_cent": 75220,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 5,
+      "entradas": 92,
+      "importe_cent": 73140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 6,
+      "entradas": 105,
+      "importe_cent": 83310,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1203": {
+   "nombre": "Nimbo Estación",
+   "panel": 1,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:40",
+      "sala": 3,
+      "entradas": 40,
+      "importe_cent": 33400,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 5,
+      "entradas": 24,
+      "importe_cent": 20040,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 6,
+      "entradas": 31,
+      "importe_cent": 25610,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 1,
+      "entradas": 34,
+      "importe_cent": 27840,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 2,
+      "entradas": 57,
+      "importe_cent": 46770,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 4,
+      "entradas": 36,
+      "importe_cent": 29620,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 7,
+      "entradas": 45,
+      "importe_cent": 37190,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 2,
+      "entradas": 49,
+      "importe_cent": 41410,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 7,
+      "entradas": 70,
+      "importe_cent": 58560,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 5,
+      "entradas": 48,
+      "importe_cent": 40080,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 6,
+      "entradas": 41,
+      "importe_cent": 34070,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 42,
+      "importe_cent": 34740,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 4,
+      "entradas": 55,
+      "importe_cent": 46310,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 3,
+      "entradas": 47,
+      "importe_cent": 39190,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:30",
+      "sala": 7,
+      "entradas": 58,
+      "importe_cent": 28420,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 5,
+      "entradas": 42,
+      "importe_cent": 20580,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 3,
+      "entradas": 51,
+      "importe_cent": 24990,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 1,
+      "entradas": 88,
+      "importe_cent": 43120,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 86,
+      "importe_cent": 42140,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 4,
+      "entradas": 87,
+      "importe_cent": 42630,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 6,
+      "entradas": 72,
+      "importe_cent": 35280,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 3,
+      "entradas": 72,
+      "importe_cent": 35280,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 2,
+      "entradas": 100,
+      "importe_cent": 49000,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 4,
+      "entradas": 84,
+      "importe_cent": 41160,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 7,
+      "entradas": 66,
+      "importe_cent": 32340,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 5,
+      "entradas": 121,
+      "importe_cent": 59290,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 6,
+      "entradas": 74,
+      "importe_cent": 36260,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 86,
+      "importe_cent": 42140,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:45",
+      "sala": 4,
+      "entradas": 40,
+      "importe_cent": 33620,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 7,
+      "entradas": 34,
+      "importe_cent": 27840,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 1,
+      "entradas": 61,
+      "importe_cent": 50990,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 3,
+      "entradas": 63,
+      "importe_cent": 52550,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 2,
+      "entradas": 35,
+      "importe_cent": 28950,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 6,
+      "entradas": 55,
+      "importe_cent": 45430,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 5,
+      "entradas": 31,
+      "importe_cent": 25830,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 7,
+      "entradas": 37,
+      "importe_cent": 30950,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 2,
+      "entradas": 44,
+      "importe_cent": 36080,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 4,
+      "entradas": 47,
+      "importe_cent": 39850,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 1,
+      "entradas": 48,
+      "importe_cent": 39200,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 6,
+      "entradas": 45,
+      "importe_cent": 37630,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 3,
+      "entradas": 35,
+      "importe_cent": 28950,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 5,
+      "entradas": 86,
+      "importe_cent": 72140,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "17:05",
+      "sala": 3,
+      "entradas": 35,
+      "importe_cent": 29610,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 5,
+      "entradas": 36,
+      "importe_cent": 29840,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 2,
+      "entradas": 57,
+      "importe_cent": 47430,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 6,
+      "entradas": 60,
+      "importe_cent": 49440,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 7,
+      "entradas": 43,
+      "importe_cent": 35630,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 4,
+      "entradas": 49,
+      "importe_cent": 40530,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 39,
+      "importe_cent": 32510,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 3,
+      "entradas": 68,
+      "importe_cent": 56120,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 6,
+      "entradas": 81,
+      "importe_cent": 67690,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 7,
+      "entradas": 73,
+      "importe_cent": 59910,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 52,
+      "importe_cent": 43420,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 1,
+      "entradas": 74,
+      "importe_cent": 62560,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 4,
+      "entradas": 59,
+      "importe_cent": 48770,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 5,
+      "entradas": 46,
+      "importe_cent": 37860,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:10",
+      "sala": 7,
+      "entradas": 59,
+      "importe_cent": 48990,
+      "cancelada": false
+     },
+     {
+      "hora": "16:25",
+      "sala": 5,
+      "entradas": 48,
+      "importe_cent": 40300,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 1,
+      "entradas": 45,
+      "importe_cent": 37410,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 2,
+      "entradas": 45,
+      "importe_cent": 37850,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 4,
+      "entradas": 49,
+      "importe_cent": 40090,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 6,
+      "entradas": 36,
+      "importe_cent": 29400,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 3,
+      "entradas": 53,
+      "importe_cent": 44530,
+      "cancelada": false
+     },
+     {
+      "hora": "18:30",
+      "sala": 1,
+      "entradas": 73,
+      "importe_cent": 59910,
+      "cancelada": false
+     },
+     {
+      "hora": "18:50",
+      "sala": 2,
+      "entradas": 71,
+      "importe_cent": 59450,
+      "cancelada": false
+     },
+     {
+      "hora": "18:55",
+      "sala": 7,
+      "entradas": 66,
+      "importe_cent": 55440,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 4,
+      "entradas": 42,
+      "importe_cent": 35400,
+      "cancelada": false
+     },
+     {
+      "hora": "19:25",
+      "sala": 5,
+      "entradas": 83,
+      "importe_cent": 69910,
+      "cancelada": false
+     },
+     {
+      "hora": "19:25",
+      "sala": 6,
+      "entradas": 73,
+      "importe_cent": 59690,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 3,
+      "entradas": 54,
+      "importe_cent": 44320,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 4,
+      "entradas": 77,
+      "importe_cent": 63690,
+      "cancelada": false
+     },
+     {
+      "hora": "21:10",
+      "sala": 6,
+      "entradas": 56,
+      "importe_cent": 46760,
+      "cancelada": false
+     },
+     {
+      "hora": "21:15",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 41650,
+      "cancelada": false
+     },
+     {
+      "hora": "21:20",
+      "sala": 5,
+      "entradas": 75,
+      "importe_cent": 62570,
+      "cancelada": false
+     },
+     {
+      "hora": "21:35",
+      "sala": 3,
+      "entradas": 45,
+      "importe_cent": 37190,
+      "cancelada": false
+     },
+     {
+      "hora": "21:40",
+      "sala": 1,
+      "entradas": 86,
+      "importe_cent": 71040,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 7,
+      "entradas": 55,
+      "importe_cent": 45870,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:00",
+      "sala": 6,
+      "entradas": 38,
+      "importe_cent": 31620,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 3,
+      "entradas": 66,
+      "importe_cent": 53900,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 4,
+      "entradas": 68,
+      "importe_cent": 56120,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 1,
+      "entradas": 38,
+      "importe_cent": 31620,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 7,
+      "entradas": 73,
+      "importe_cent": 60790,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 2,
+      "entradas": 44,
+      "importe_cent": 35860,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 5,
+      "entradas": 51,
+      "importe_cent": 42090,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 1,
+      "entradas": 75,
+      "importe_cent": 61470,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 3,
+      "entradas": 59,
+      "importe_cent": 49430,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 2,
+      "entradas": 56,
+      "importe_cent": 45880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 5,
+      "entradas": 85,
+      "importe_cent": 71250,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 6,
+      "entradas": 72,
+      "importe_cent": 59680,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 4,
+      "entradas": 101,
+      "importe_cent": 83290,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 7,
+      "entradas": 72,
+      "importe_cent": 59900,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 1,
+      "entradas": 94,
+      "importe_cent": 77720,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 3,
+      "entradas": 108,
+      "importe_cent": 91280,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 5,
+      "entradas": 119,
+      "importe_cent": 97110,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 7,
+      "entradas": 83,
+      "importe_cent": 67930,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 6,
+      "entradas": 54,
+      "importe_cent": 45420,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 2,
+      "entradas": 116,
+      "importe_cent": 97520,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 4,
+      "entradas": 115,
+      "importe_cent": 97290,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:00",
+      "sala": 4,
+      "entradas": 78,
+      "importe_cent": 65240,
+      "cancelada": false
+     },
+     {
+      "hora": "12:05",
+      "sala": 3,
+      "entradas": 56,
+      "importe_cent": 46980,
+      "cancelada": false
+     },
+     {
+      "hora": "12:05",
+      "sala": 7,
+      "entradas": 77,
+      "importe_cent": 64790,
+      "cancelada": false
+     },
+     {
+      "hora": "12:10",
+      "sala": 5,
+      "entradas": 70,
+      "importe_cent": 57900,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 1,
+      "entradas": 84,
+      "importe_cent": 68600,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 2,
+      "entradas": 41,
+      "importe_cent": 34290,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 6,
+      "entradas": 68,
+      "importe_cent": 57220,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 4,
+      "entradas": 68,
+      "importe_cent": 57220,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 3,
+      "entradas": 56,
+      "importe_cent": 46980,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 2,
+      "entradas": 66,
+      "importe_cent": 53900,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 1,
+      "entradas": 61,
+      "importe_cent": 49890,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 5,
+      "entradas": 40,
+      "importe_cent": 32960,
+      "cancelada": false
+     },
+     {
+      "hora": "17:50",
+      "sala": 6,
+      "entradas": 37,
+      "importe_cent": 31170,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 7,
+      "entradas": 66,
+      "importe_cent": 55220,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 3,
+      "entradas": 101,
+      "importe_cent": 84610,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 111,
+      "importe_cent": 91310,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 6,
+      "entradas": 99,
+      "importe_cent": 81290,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 4,
+      "entradas": 47,
+      "importe_cent": 39410,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 7,
+      "entradas": 55,
+      "importe_cent": 45430,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 1,
+      "entradas": 59,
+      "importe_cent": 49870,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 5,
+      "entradas": 83,
+      "importe_cent": 70130,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1356": {
+   "nombre": "Nimbo Ribera",
+   "panel": 2,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "17:05",
+      "sala": 5,
+      "entradas": 36,
+      "importe_cent": 26880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 3,
+      "entradas": 23,
+      "importe_cent": 17540,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 4,
+      "entradas": 33,
+      "importe_cent": 25080,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 1,
+      "entradas": 38,
+      "importe_cent": 28960,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 2,
+      "entradas": 36,
+      "importe_cent": 27980,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 3,
+      "entradas": 49,
+      "importe_cent": 37980,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 5,
+      "entradas": 45,
+      "importe_cent": 34040,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 2,
+      "entradas": 52,
+      "importe_cent": 39560,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 4,
+      "entradas": 44,
+      "importe_cent": 33000,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 54,
+      "importe_cent": 41860,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:45",
+      "sala": 3,
+      "entradas": 59,
+      "importe_cent": 28910,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 95,
+      "importe_cent": 46550,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 4,
+      "entradas": 51,
+      "importe_cent": 24990,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 5,
+      "entradas": 61,
+      "importe_cent": 29890,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 1,
+      "entradas": 70,
+      "importe_cent": 34300,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 1,
+      "entradas": 124,
+      "importe_cent": 60760,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 3,
+      "entradas": 163,
+      "importe_cent": 79870,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 5,
+      "entradas": 127,
+      "importe_cent": 62230,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 2,
+      "entradas": 79,
+      "importe_cent": 38710,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 89,
+      "importe_cent": 43610,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 48,
+      "importe_cent": 36940,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 3,
+      "entradas": 31,
+      "importe_cent": 23440,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 5,
+      "entradas": 36,
+      "importe_cent": 26880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 4,
+      "entradas": 27,
+      "importe_cent": 20600,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 48,
+      "importe_cent": 36500,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 5,
+      "entradas": 51,
+      "importe_cent": 38300,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 1,
+      "entradas": 46,
+      "importe_cent": 34860,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 3,
+      "entradas": 65,
+      "importe_cent": 50220,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 4,
+      "entradas": 50,
+      "importe_cent": 38800,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 2,
+      "entradas": 57,
+      "importe_cent": 43660,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:45",
+      "sala": 3,
+      "entradas": 52,
+      "importe_cent": 39560,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 35,
+      "importe_cent": 26940,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 60,
+      "importe_cent": 46120,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 5,
+      "entradas": 54,
+      "importe_cent": 41200,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 4,
+      "entradas": 30,
+      "importe_cent": 23060,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 1,
+      "entradas": 58,
+      "importe_cent": 44480,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 2,
+      "entradas": 42,
+      "importe_cent": 31800,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 3,
+      "entradas": 85,
+      "importe_cent": 63980,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 5,
+      "entradas": 76,
+      "importe_cent": 57700,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 50,
+      "importe_cent": 37260,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:00",
+      "sala": 1,
+      "entradas": 30,
+      "importe_cent": 22840,
+      "cancelada": false
+     },
+     {
+      "hora": "16:00",
+      "sala": 2,
+      "entradas": 53,
+      "importe_cent": 40820,
+      "cancelada": false
+     },
+     {
+      "hora": "16:05",
+      "sala": 5,
+      "entradas": 36,
+      "importe_cent": 27100,
+      "cancelada": false
+     },
+     {
+      "hora": "16:25",
+      "sala": 3,
+      "entradas": 32,
+      "importe_cent": 23820,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 4,
+      "entradas": 35,
+      "importe_cent": 26280,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 2,
+      "entradas": 82,
+      "importe_cent": 62840,
+      "cancelada": false
+     },
+     {
+      "hora": "18:55",
+      "sala": 5,
+      "entradas": 85,
+      "importe_cent": 64640,
+      "cancelada": false
+     },
+     {
+      "hora": "19:00",
+      "sala": 3,
+      "entradas": 81,
+      "importe_cent": 61800,
+      "cancelada": false
+     },
+     {
+      "hora": "19:10",
+      "sala": 1,
+      "entradas": 44,
+      "importe_cent": 33880,
+      "cancelada": false
+     },
+     {
+      "hora": "19:20",
+      "sala": 4,
+      "entradas": 67,
+      "importe_cent": 50100,
+      "cancelada": false
+     },
+     {
+      "hora": "21:10",
+      "sala": 4,
+      "entradas": 76,
+      "importe_cent": 58580,
+      "cancelada": false
+     },
+     {
+      "hora": "21:20",
+      "sala": 3,
+      "entradas": 40,
+      "importe_cent": 30160,
+      "cancelada": false
+     },
+     {
+      "hora": "21:50",
+      "sala": 1,
+      "entradas": 48,
+      "importe_cent": 36940,
+      "cancelada": false
+     },
+     {
+      "hora": "21:50",
+      "sala": 2,
+      "entradas": 42,
+      "importe_cent": 31800,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 5,
+      "entradas": 83,
+      "importe_cent": 62560,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:00",
+      "sala": 1,
+      "entradas": 47,
+      "importe_cent": 35240,
+      "cancelada": false
+     },
+     {
+      "hora": "12:00",
+      "sala": 5,
+      "entradas": 81,
+      "importe_cent": 61800,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 2,
+      "entradas": 70,
+      "importe_cent": 53220,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 3,
+      "entradas": 85,
+      "importe_cent": 65960,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 4,
+      "entradas": 79,
+      "importe_cent": 59940,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 4,
+      "entradas": 66,
+      "importe_cent": 50600,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 2,
+      "entradas": 84,
+      "importe_cent": 62720,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 3,
+      "entradas": 79,
+      "importe_cent": 60820,
+      "cancelada": false
+     },
+     {
+      "hora": "17:50",
+      "sala": 1,
+      "entradas": 42,
+      "importe_cent": 31800,
+      "cancelada": false
+     },
+     {
+      "hora": "17:55",
+      "sala": 5,
+      "entradas": 65,
+      "importe_cent": 49340,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 5,
+      "entradas": 53,
+      "importe_cent": 39500,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 2,
+      "entradas": 112,
+      "importe_cent": 85680,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 3,
+      "entradas": 103,
+      "importe_cent": 77640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 1,
+      "entradas": 81,
+      "importe_cent": 60480,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 4,
+      "entradas": 126,
+      "importe_cent": 94300,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:10",
+      "sala": 3,
+      "entradas": 76,
+      "importe_cent": 58140,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 4,
+      "entradas": 40,
+      "importe_cent": 30380,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 2,
+      "entradas": 53,
+      "importe_cent": 40820,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 1,
+      "entradas": 37,
+      "importe_cent": 28580,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 5,
+      "entradas": 41,
+      "importe_cent": 31640,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 3,
+      "entradas": 67,
+      "importe_cent": 51860,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 37,
+      "importe_cent": 28580,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 1,
+      "entradas": 59,
+      "importe_cent": 45520,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 5,
+      "entradas": 52,
+      "importe_cent": 39340,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 4,
+      "entradas": 82,
+      "importe_cent": 61080,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 5,
+      "entradas": 97,
+      "importe_cent": 74260,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 2,
+      "entradas": 61,
+      "importe_cent": 46500,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 1,
+      "entradas": 101,
+      "importe_cent": 77760,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 3,
+      "entradas": 96,
+      "importe_cent": 71680,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 4,
+      "entradas": 108,
+      "importe_cent": 82840,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1412": {
+   "nombre": "Nimbo Arenal",
+   "panel": 1,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:35",
+      "sala": 9,
+      "entradas": 49,
+      "importe_cent": 44130,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 7,
+      "entradas": 26,
+      "importe_cent": 22720,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 2,
+      "entradas": 52,
+      "importe_cent": 45880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 5,
+      "entradas": 37,
+      "importe_cent": 33170,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 34,
+      "importe_cent": 29880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 3,
+      "entradas": 24,
+      "importe_cent": 21040,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 4,
+      "entradas": 26,
+      "importe_cent": 22940,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 6,
+      "entradas": 53,
+      "importe_cent": 46390,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 8,
+      "entradas": 33,
+      "importe_cent": 29590,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 3,
+      "entradas": 48,
+      "importe_cent": 42080,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 8,
+      "entradas": 40,
+      "importe_cent": 35580,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 4,
+      "entradas": 37,
+      "importe_cent": 33170,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 6,
+      "entradas": 34,
+      "importe_cent": 30540,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 7,
+      "entradas": 76,
+      "importe_cent": 67580,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 68,
+      "importe_cent": 61520,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 9,
+      "entradas": 65,
+      "importe_cent": 57130,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 5,
+      "entradas": 78,
+      "importe_cent": 69040,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 2,
+      "entradas": 33,
+      "importe_cent": 28930,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:30",
+      "sala": 4,
+      "entradas": 61,
+      "importe_cent": 29890,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 5,
+      "entradas": 40,
+      "importe_cent": 19600,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 1,
+      "entradas": 43,
+      "importe_cent": 21070,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 2,
+      "entradas": 40,
+      "importe_cent": 19600,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 8,
+      "entradas": 50,
+      "importe_cent": 24500,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 7,
+      "entradas": 68,
+      "importe_cent": 33320,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 9,
+      "entradas": 81,
+      "importe_cent": 39690,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 3,
+      "entradas": 73,
+      "importe_cent": 35770,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 6,
+      "entradas": 59,
+      "importe_cent": 28910,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 2,
+      "entradas": 112,
+      "importe_cent": 54880,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 5,
+      "entradas": 119,
+      "importe_cent": 58310,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 6,
+      "entradas": 53,
+      "importe_cent": 25970,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 4,
+      "entradas": 99,
+      "importe_cent": 48510,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 1,
+      "entradas": 109,
+      "importe_cent": 53410,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 8,
+      "entradas": 61,
+      "importe_cent": 29890,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 7,
+      "entradas": 82,
+      "importe_cent": 40180,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 3,
+      "entradas": 83,
+      "importe_cent": 40670,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 9,
+      "entradas": 98,
+      "importe_cent": 48020,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:50",
+      "sala": 9,
+      "entradas": 28,
+      "importe_cent": 24620,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 5,
+      "entradas": 34,
+      "importe_cent": 29880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 7,
+      "entradas": 37,
+      "importe_cent": 33170,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 8,
+      "entradas": 62,
+      "importe_cent": 55600,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 3,
+      "entradas": 61,
+      "importe_cent": 54870,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 2,
+      "entradas": 28,
+      "importe_cent": 25060,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 6,
+      "entradas": 43,
+      "importe_cent": 37990,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 4,
+      "entradas": 34,
+      "importe_cent": 30100,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 26,
+      "importe_cent": 22940,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 6,
+      "entradas": 66,
+      "importe_cent": 58740,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 1,
+      "entradas": 54,
+      "importe_cent": 47560,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 3,
+      "entradas": 82,
+      "importe_cent": 73060,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 8,
+      "entradas": 80,
+      "importe_cent": 71160,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 2,
+      "entradas": 60,
+      "importe_cent": 52820,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 7,
+      "entradas": 56,
+      "importe_cent": 49240,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 9,
+      "entradas": 62,
+      "importe_cent": 54940,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 4,
+      "entradas": 43,
+      "importe_cent": 38210,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 5,
+      "entradas": 46,
+      "importe_cent": 40400,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:30",
+      "sala": 4,
+      "entradas": 43,
+      "importe_cent": 38210,
+      "cancelada": false
+     },
+     {
+      "hora": "16:30",
+      "sala": 5,
+      "entradas": 82,
+      "importe_cent": 71960,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 1,
+      "entradas": 43,
+      "importe_cent": 37770,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 9,
+      "entradas": 51,
+      "importe_cent": 45590,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 6,
+      "entradas": 41,
+      "importe_cent": 37190,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 7,
+      "entradas": 51,
+      "importe_cent": 46250,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 2,
+      "entradas": 69,
+      "importe_cent": 62470,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 3,
+      "entradas": 70,
+      "importe_cent": 62980,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 8,
+      "entradas": 33,
+      "importe_cent": 28930,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 1,
+      "entradas": 92,
+      "importe_cent": 83220,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 3,
+      "entradas": 46,
+      "importe_cent": 40400,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 4,
+      "entradas": 49,
+      "importe_cent": 43690,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 7,
+      "entradas": 62,
+      "importe_cent": 54940,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 8,
+      "entradas": 71,
+      "importe_cent": 62390,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 2,
+      "entradas": 43,
+      "importe_cent": 38210,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 5,
+      "entradas": 85,
+      "importe_cent": 75690,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 6,
+      "entradas": 58,
+      "importe_cent": 51140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 9,
+      "entradas": 72,
+      "importe_cent": 64000,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:00",
+      "sala": 9,
+      "entradas": 66,
+      "importe_cent": 59400,
+      "cancelada": false
+     },
+     {
+      "hora": "16:05",
+      "sala": 6,
+      "entradas": 60,
+      "importe_cent": 53700,
+      "cancelada": false
+     },
+     {
+      "hora": "16:05",
+      "sala": 7,
+      "entradas": 30,
+      "importe_cent": 26520,
+      "cancelada": false
+     },
+     {
+      "hora": "16:10",
+      "sala": 3,
+      "entradas": 49,
+      "importe_cent": 43250,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 4,
+      "entradas": 69,
+      "importe_cent": 60930,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 1,
+      "entradas": 54,
+      "importe_cent": 48440,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 8,
+      "entradas": 52,
+      "importe_cent": 46760,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 2,
+      "entradas": 69,
+      "importe_cent": 61370,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 5,
+      "entradas": 61,
+      "importe_cent": 53770,
+      "cancelada": false
+     },
+     {
+      "hora": "18:35",
+      "sala": 1,
+      "entradas": 49,
+      "importe_cent": 44130,
+      "cancelada": false
+     },
+     {
+      "hora": "18:50",
+      "sala": 6,
+      "entradas": 75,
+      "importe_cent": 67730,
+      "cancelada": false
+     },
+     {
+      "hora": "18:55",
+      "sala": 9,
+      "entradas": 42,
+      "importe_cent": 36820,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 5,
+      "entradas": 97,
+      "importe_cent": 85550,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 8,
+      "entradas": 43,
+      "importe_cent": 37770,
+      "cancelada": false
+     },
+     {
+      "hora": "19:15",
+      "sala": 4,
+      "entradas": 60,
+      "importe_cent": 53260,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 2,
+      "entradas": 39,
+      "importe_cent": 34190,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 3,
+      "entradas": 98,
+      "importe_cent": 86060,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 7,
+      "entradas": 84,
+      "importe_cent": 74300,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 7,
+      "entradas": 39,
+      "importe_cent": 34630,
+      "cancelada": false
+     },
+     {
+      "hora": "21:15",
+      "sala": 5,
+      "entradas": 68,
+      "importe_cent": 59980,
+      "cancelada": false
+     },
+     {
+      "hora": "21:20",
+      "sala": 8,
+      "entradas": 94,
+      "importe_cent": 83360,
+      "cancelada": false
+     },
+     {
+      "hora": "21:30",
+      "sala": 1,
+      "entradas": 40,
+      "importe_cent": 36240,
+      "cancelada": false
+     },
+     {
+      "hora": "21:45",
+      "sala": 6,
+      "entradas": 49,
+      "importe_cent": 44350,
+      "cancelada": false
+     },
+     {
+      "hora": "21:50",
+      "sala": 4,
+      "entradas": 51,
+      "importe_cent": 45590,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 2,
+      "entradas": 46,
+      "importe_cent": 41280,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 9,
+      "entradas": 91,
+      "importe_cent": 79850,
+      "cancelada": false
+     },
+     {
+      "hora": "22:00",
+      "sala": 3,
+      "entradas": 30,
+      "importe_cent": 26960,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:00",
+      "sala": 1,
+      "entradas": 61,
+      "importe_cent": 53550,
+      "cancelada": false
+     },
+     {
+      "hora": "12:10",
+      "sala": 6,
+      "entradas": 65,
+      "importe_cent": 56910,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 5,
+      "entradas": 63,
+      "importe_cent": 55450,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 9,
+      "entradas": 99,
+      "importe_cent": 88990,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 8,
+      "entradas": 93,
+      "importe_cent": 82410,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 3,
+      "entradas": 76,
+      "importe_cent": 66920,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 4,
+      "entradas": 78,
+      "importe_cent": 69260,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 7,
+      "entradas": 48,
+      "importe_cent": 42080,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 2,
+      "entradas": 85,
+      "importe_cent": 74590,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 6,
+      "entradas": 81,
+      "importe_cent": 72330,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 8,
+      "entradas": 44,
+      "importe_cent": 39160,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 9,
+      "entradas": 44,
+      "importe_cent": 38940,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 7,
+      "entradas": 46,
+      "importe_cent": 41500,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 2,
+      "entradas": 84,
+      "importe_cent": 74960,
+      "cancelada": true
+     },
+     {
+      "hora": "17:45",
+      "sala": 3,
+      "entradas": 85,
+      "importe_cent": 77010,
+      "cancelada": false
+     },
+     {
+      "hora": "17:55",
+      "sala": 5,
+      "entradas": 95,
+      "importe_cent": 84090,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 1,
+      "entradas": 130,
+      "importe_cent": 113820,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 4,
+      "entradas": 67,
+      "importe_cent": 60790,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 3,
+      "entradas": 106,
+      "importe_cent": 93220,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 5,
+      "entradas": 62,
+      "importe_cent": 54720,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 9,
+      "entradas": 128,
+      "importe_cent": 115660,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 8,
+      "entradas": 64,
+      "importe_cent": 56620,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 59,
+      "importe_cent": 52530,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 4,
+      "entradas": 58,
+      "importe_cent": 52240,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 6,
+      "entradas": 109,
+      "importe_cent": 96290,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 2,
+      "entradas": 113,
+      "importe_cent": 99870,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 7,
+      "entradas": 59,
+      "importe_cent": 52090,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:10",
+      "sala": 2,
+      "entradas": 84,
+      "importe_cent": 74520,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 5,
+      "entradas": 58,
+      "importe_cent": 51800,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 9,
+      "entradas": 58,
+      "importe_cent": 52460,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 1,
+      "entradas": 61,
+      "importe_cent": 54650,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 3,
+      "entradas": 44,
+      "importe_cent": 39160,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 6,
+      "entradas": 80,
+      "importe_cent": 70280,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 7,
+      "entradas": 35,
+      "importe_cent": 31050,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 8,
+      "entradas": 47,
+      "importe_cent": 41790,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 4,
+      "entradas": 84,
+      "importe_cent": 75400,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 3,
+      "entradas": 56,
+      "importe_cent": 49240,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 4,
+      "entradas": 42,
+      "importe_cent": 37260,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 5,
+      "entradas": 41,
+      "importe_cent": 36530,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 6,
+      "entradas": 62,
+      "importe_cent": 54500,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 8,
+      "entradas": 35,
+      "importe_cent": 31270,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 2,
+      "entradas": 58,
+      "importe_cent": 51800,
+      "cancelada": true
+     },
+     {
+      "hora": "17:15",
+      "sala": 7,
+      "entradas": 76,
+      "importe_cent": 66700,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 9,
+      "entradas": 42,
+      "importe_cent": 36820,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 1,
+      "entradas": 62,
+      "importe_cent": 54500,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 3,
+      "entradas": 116,
+      "importe_cent": 103380,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 9,
+      "entradas": 106,
+      "importe_cent": 92780,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 5,
+      "entradas": 84,
+      "importe_cent": 73640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 7,
+      "entradas": 105,
+      "importe_cent": 92490,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 1,
+      "entradas": 94,
+      "importe_cent": 82920,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 6,
+      "entradas": 111,
+      "importe_cent": 98410,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 4,
+      "entradas": 45,
+      "importe_cent": 39450,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 2,
+      "entradas": 63,
+      "importe_cent": 55230,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 8,
+      "entradas": 86,
+      "importe_cent": 77740,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1528": {
+   "nombre": "Nimbo Las Lomas",
+   "panel": 1,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:40",
+      "sala": 1,
+      "entradas": 28,
+      "importe_cent": 20360,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 5,
+      "entradas": 22,
+      "importe_cent": 16060,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 2,
+      "entradas": 37,
+      "importe_cent": 27030,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 4,
+      "entradas": 39,
+      "importe_cent": 28390,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 3,
+      "entradas": 21,
+      "importe_cent": 15270,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 3,
+      "entradas": 46,
+      "importe_cent": 34360,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 5,
+      "entradas": 41,
+      "importe_cent": 30190,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 1,
+      "entradas": 34,
+      "importe_cent": 24880,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 4,
+      "entradas": 56,
+      "importe_cent": 41160,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 37430,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:30",
+      "sala": 4,
+      "entradas": 66,
+      "importe_cent": 32340,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 3,
+      "entradas": 52,
+      "importe_cent": 25480,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 5,
+      "entradas": 98,
+      "importe_cent": 48020,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 2,
+      "entradas": 48,
+      "importe_cent": 23520,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 1,
+      "entradas": 65,
+      "importe_cent": 31850,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 2,
+      "entradas": 125,
+      "importe_cent": 61250,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 5,
+      "entradas": 131,
+      "importe_cent": 64190,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 1,
+      "entradas": 57,
+      "importe_cent": 27930,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 3,
+      "entradas": 116,
+      "importe_cent": 56840,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 4,
+      "entradas": 77,
+      "importe_cent": 37730,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:30",
+      "sala": 4,
+      "entradas": 33,
+      "importe_cent": 24530,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 1,
+      "entradas": 27,
+      "importe_cent": 19350,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 2,
+      "entradas": 37,
+      "importe_cent": 27030,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 3,
+      "entradas": 41,
+      "importe_cent": 29970,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 5,
+      "entradas": 33,
+      "importe_cent": 23650,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 4,
+      "entradas": 61,
+      "importe_cent": 43570,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 2,
+      "entradas": 32,
+      "importe_cent": 23300,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 1,
+      "entradas": 43,
+      "importe_cent": 31110,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 5,
+      "entradas": 64,
+      "importe_cent": 46160,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 3,
+      "entradas": 38,
+      "importe_cent": 28040,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:45",
+      "sala": 5,
+      "entradas": 50,
+      "importe_cent": 35980,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 4,
+      "entradas": 45,
+      "importe_cent": 32910,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 24,
+      "importe_cent": 17200,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 3,
+      "entradas": 45,
+      "importe_cent": 32470,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 1,
+      "entradas": 41,
+      "importe_cent": 30630,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 1,
+      "entradas": 42,
+      "importe_cent": 31200,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 4,
+      "entradas": 32,
+      "importe_cent": 23300,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 3,
+      "entradas": 60,
+      "importe_cent": 43880,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 2,
+      "entradas": 55,
+      "importe_cent": 39930,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 5,
+      "entradas": 54,
+      "importe_cent": 39140,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:25",
+      "sala": 2,
+      "entradas": 28,
+      "importe_cent": 20580,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 3,
+      "entradas": 59,
+      "importe_cent": 42650,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 5,
+      "entradas": 49,
+      "importe_cent": 35850,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 1,
+      "entradas": 35,
+      "importe_cent": 25670,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 4,
+      "entradas": 29,
+      "importe_cent": 21590,
+      "cancelada": false
+     },
+     {
+      "hora": "18:35",
+      "sala": 2,
+      "entradas": 61,
+      "importe_cent": 44890,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 4,
+      "entradas": 40,
+      "importe_cent": 29620,
+      "cancelada": false
+     },
+     {
+      "hora": "19:00",
+      "sala": 3,
+      "entradas": 40,
+      "importe_cent": 29180,
+      "cancelada": false
+     },
+     {
+      "hora": "19:10",
+      "sala": 5,
+      "entradas": 55,
+      "importe_cent": 40590,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 1,
+      "entradas": 61,
+      "importe_cent": 44670,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 1,
+      "entradas": 80,
+      "importe_cent": 57920,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 5,
+      "entradas": 56,
+      "importe_cent": 40940,
+      "cancelada": false
+     },
+     {
+      "hora": "21:25",
+      "sala": 2,
+      "entradas": 74,
+      "importe_cent": 53620,
+      "cancelada": false
+     },
+     {
+      "hora": "21:40",
+      "sala": 3,
+      "entradas": 57,
+      "importe_cent": 41290,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 4,
+      "entradas": 41,
+      "importe_cent": 29750,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:00",
+      "sala": 2,
+      "entradas": 61,
+      "importe_cent": 44890,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 4,
+      "entradas": 44,
+      "importe_cent": 32120,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 1,
+      "entradas": 55,
+      "importe_cent": 40590,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 3,
+      "entradas": 70,
+      "importe_cent": 50460,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 5,
+      "entradas": 35,
+      "importe_cent": 25670,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 3,
+      "entradas": 67,
+      "importe_cent": 49410,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 5,
+      "entradas": 71,
+      "importe_cent": 51470,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 4,
+      "entradas": 77,
+      "importe_cent": 55550,
+      "cancelada": false
+     },
+     {
+      "hora": "17:50",
+      "sala": 1,
+      "entradas": 73,
+      "importe_cent": 52830,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 2,
+      "entradas": 49,
+      "importe_cent": 35630,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 1,
+      "entradas": 83,
+      "importe_cent": 60510,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 3,
+      "entradas": 58,
+      "importe_cent": 41640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 5,
+      "entradas": 94,
+      "importe_cent": 69200,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 4,
+      "entradas": 71,
+      "importe_cent": 50810,
+      "cancelada": false
+     },
+     {
+      "hora": "20:55",
+      "sala": 2,
+      "entradas": 109,
+      "importe_cent": 81050,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:00",
+      "sala": 1,
+      "entradas": 62,
+      "importe_cent": 44360,
+      "cancelada": false
+     },
+     {
+      "hora": "12:10",
+      "sala": 5,
+      "entradas": 66,
+      "importe_cent": 47300,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 3,
+      "entradas": 58,
+      "importe_cent": 42300,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 4,
+      "entradas": 55,
+      "importe_cent": 40370,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 2,
+      "entradas": 55,
+      "importe_cent": 39710,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 3,
+      "entradas": 38,
+      "importe_cent": 27600,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 4,
+      "entradas": 35,
+      "importe_cent": 25890,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 2,
+      "entradas": 30,
+      "importe_cent": 22380,
+      "cancelada": false
+     },
+     {
+      "hora": "17:50",
+      "sala": 1,
+      "entradas": 65,
+      "importe_cent": 47830,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 5,
+      "entradas": 49,
+      "importe_cent": 36510,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 1,
+      "entradas": 83,
+      "importe_cent": 59410,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 2,
+      "entradas": 84,
+      "importe_cent": 60640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 3,
+      "entradas": 72,
+      "importe_cent": 51600,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 5,
+      "entradas": 85,
+      "importe_cent": 61430,
+      "cancelada": false
+     },
+     {
+      "hora": "20:55",
+      "sala": 4,
+      "entradas": 66,
+      "importe_cent": 49060,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1609": {
+   "nombre": "Nimbo Plaza Nueva",
+   "panel": 2,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:30",
+      "sala": 5,
+      "entradas": 20,
+      "importe_cent": 16080,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 4,
+      "entradas": 24,
+      "importe_cent": 19560,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 6,
+      "entradas": 36,
+      "importe_cent": 28680,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 1,
+      "entradas": 47,
+      "importe_cent": 37590,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 2,
+      "entradas": 43,
+      "importe_cent": 34990,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 3,
+      "entradas": 29,
+      "importe_cent": 23030,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 4,
+      "entradas": 54,
+      "importe_cent": 43020,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 5,
+      "entradas": 62,
+      "importe_cent": 50200,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 6,
+      "entradas": 32,
+      "importe_cent": 25640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 1,
+      "entradas": 56,
+      "importe_cent": 44760,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 3,
+      "entradas": 37,
+      "importe_cent": 30430,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 2,
+      "entradas": 52,
+      "importe_cent": 42820,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:30",
+      "sala": 2,
+      "entradas": 81,
+      "importe_cent": 39690,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 4,
+      "entradas": 49,
+      "importe_cent": 24010,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 3,
+      "entradas": 71,
+      "importe_cent": 34790,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 1,
+      "entradas": 85,
+      "importe_cent": 41650,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 5,
+      "entradas": 44,
+      "importe_cent": 21560,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 6,
+      "entradas": 71,
+      "importe_cent": 34790,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 6,
+      "entradas": 104,
+      "importe_cent": 50960,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 1,
+      "entradas": 71,
+      "importe_cent": 34790,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 77,
+      "importe_cent": 37730,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 3,
+      "entradas": 125,
+      "importe_cent": 61250,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 4,
+      "entradas": 92,
+      "importe_cent": 45080,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 5,
+      "entradas": 102,
+      "importe_cent": 49980,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:35",
+      "sala": 5,
+      "entradas": 46,
+      "importe_cent": 37600,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 6,
+      "entradas": 46,
+      "importe_cent": 37820,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 2,
+      "entradas": 39,
+      "importe_cent": 32170,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 3,
+      "entradas": 29,
+      "importe_cent": 23470,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 4,
+      "entradas": 29,
+      "importe_cent": 23690,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 26,
+      "importe_cent": 20860,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 1,
+      "entradas": 47,
+      "importe_cent": 38030,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 4,
+      "entradas": 76,
+      "importe_cent": 62380,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 5,
+      "entradas": 73,
+      "importe_cent": 58230,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 6,
+      "entradas": 67,
+      "importe_cent": 54770,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 3,
+      "entradas": 43,
+      "importe_cent": 34990,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 2,
+      "entradas": 43,
+      "importe_cent": 35430,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:30",
+      "sala": 2,
+      "entradas": 20,
+      "importe_cent": 16300,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 6,
+      "entradas": 37,
+      "importe_cent": 29990,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 3,
+      "entradas": 47,
+      "importe_cent": 37590,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 1,
+      "entradas": 51,
+      "importe_cent": 41950,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 5,
+      "entradas": 31,
+      "importe_cent": 25210,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 4,
+      "entradas": 50,
+      "importe_cent": 40860,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 3,
+      "entradas": 61,
+      "importe_cent": 49550,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 70,
+      "importe_cent": 57600,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 6,
+      "entradas": 48,
+      "importe_cent": 38680,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 2,
+      "entradas": 39,
+      "importe_cent": 31510,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 5,
+      "entradas": 59,
+      "importe_cent": 47370,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 64,
+      "importe_cent": 52380,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:00",
+      "sala": 4,
+      "entradas": 41,
+      "importe_cent": 33470,
+      "cancelada": false
+     },
+     {
+      "hora": "16:00",
+      "sala": 5,
+      "entradas": 27,
+      "importe_cent": 21950,
+      "cancelada": false
+     },
+     {
+      "hora": "16:05",
+      "sala": 2,
+      "entradas": 58,
+      "importe_cent": 47160,
+      "cancelada": false
+     },
+     {
+      "hora": "16:15",
+      "sala": 3,
+      "entradas": 51,
+      "importe_cent": 41510,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 1,
+      "entradas": 56,
+      "importe_cent": 45420,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 6,
+      "entradas": 41,
+      "importe_cent": 33250,
+      "cancelada": false
+     },
+     {
+      "hora": "18:35",
+      "sala": 3,
+      "entradas": 58,
+      "importe_cent": 46500,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 5,
+      "entradas": 38,
+      "importe_cent": 31300,
+      "cancelada": false
+     },
+     {
+      "hora": "18:55",
+      "sala": 4,
+      "entradas": 61,
+      "importe_cent": 48670,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 1,
+      "entradas": 79,
+      "importe_cent": 64990,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 2,
+      "entradas": 37,
+      "importe_cent": 29550,
+      "cancelada": false
+     },
+     {
+      "hora": "19:25",
+      "sala": 6,
+      "entradas": 43,
+      "importe_cent": 34550,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 5,
+      "entradas": 60,
+      "importe_cent": 48020,
+      "cancelada": false
+     },
+     {
+      "hora": "21:10",
+      "sala": 3,
+      "entradas": 46,
+      "importe_cent": 36720,
+      "cancelada": false
+     },
+     {
+      "hora": "21:15",
+      "sala": 1,
+      "entradas": 72,
+      "importe_cent": 58240,
+      "cancelada": false
+     },
+     {
+      "hora": "21:20",
+      "sala": 2,
+      "entradas": 56,
+      "importe_cent": 45640,
+      "cancelada": false
+     },
+     {
+      "hora": "21:30",
+      "sala": 4,
+      "entradas": 44,
+      "importe_cent": 34980,
+      "cancelada": false
+     },
+     {
+      "hora": "21:55",
+      "sala": 6,
+      "entradas": 80,
+      "importe_cent": 65200,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:05",
+      "sala": 6,
+      "entradas": 86,
+      "importe_cent": 69760,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 2,
+      "entradas": 72,
+      "importe_cent": 58020,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 5,
+      "entradas": 58,
+      "importe_cent": 46720,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 4,
+      "entradas": 78,
+      "importe_cent": 63460,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 1,
+      "entradas": 54,
+      "importe_cent": 44120,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 3,
+      "entradas": 40,
+      "importe_cent": 32380,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 3,
+      "entradas": 84,
+      "importe_cent": 67360,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 5,
+      "entradas": 39,
+      "importe_cent": 31290,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 1,
+      "entradas": 48,
+      "importe_cent": 39120,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 6,
+      "entradas": 87,
+      "importe_cent": 69310,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 4,
+      "entradas": 58,
+      "importe_cent": 46720,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 2,
+      "entradas": 50,
+      "importe_cent": 40640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 1,
+      "entradas": 120,
+      "importe_cent": 96700,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 2,
+      "entradas": 116,
+      "importe_cent": 95200,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 4,
+      "entradas": 103,
+      "importe_cent": 82130,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 5,
+      "entradas": 68,
+      "importe_cent": 55420,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 6,
+      "entradas": 120,
+      "importe_cent": 96700,
+      "cancelada": false
+     },
+     {
+      "hora": "20:55",
+      "sala": 3,
+      "entradas": 60,
+      "importe_cent": 49560,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:10",
+      "sala": 3,
+      "entradas": 44,
+      "importe_cent": 35860,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 6,
+      "entradas": 40,
+      "importe_cent": 31940,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 1,
+      "entradas": 37,
+      "importe_cent": 29990,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 2,
+      "entradas": 70,
+      "importe_cent": 57380,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 4,
+      "entradas": 53,
+      "importe_cent": 43030,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 5,
+      "entradas": 67,
+      "importe_cent": 55210,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 5,
+      "entradas": 58,
+      "importe_cent": 46940,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 73,
+      "importe_cent": 59550,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 4,
+      "entradas": 35,
+      "importe_cent": 28690,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 3,
+      "entradas": 61,
+      "importe_cent": 48450,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 6,
+      "entradas": 71,
+      "importe_cent": 56710,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 54,
+      "importe_cent": 43020,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 5,
+      "entradas": 73,
+      "importe_cent": 59550,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 40,
+      "importe_cent": 32380,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 1,
+      "entradas": 89,
+      "importe_cent": 72590,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 4,
+      "entradas": 100,
+      "importe_cent": 79740,
+      "cancelada": false
+     },
+     {
+      "hora": "20:55",
+      "sala": 6,
+      "entradas": 100,
+      "importe_cent": 79520,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 3,
+      "entradas": 88,
+      "importe_cent": 70400,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1733": {
+   "nombre": "Nimbo Torreón",
+   "panel": 1,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:35",
+      "sala": 3,
+      "entradas": 39,
+      "importe_cent": 30560,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 4,
+      "entradas": 44,
+      "importe_cent": 34100,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 2,
+      "entradas": 53,
+      "importe_cent": 40780,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 6,
+      "entradas": 24,
+      "importe_cent": 18620,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 1,
+      "entradas": 39,
+      "importe_cent": 30120,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 5,
+      "entradas": 50,
+      "importe_cent": 39140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 5,
+      "entradas": 38,
+      "importe_cent": 30160,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 1,
+      "entradas": 33,
+      "importe_cent": 25740,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 3,
+      "entradas": 38,
+      "importe_cent": 29280,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 4,
+      "entradas": 32,
+      "importe_cent": 24900,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 6,
+      "entradas": 70,
+      "importe_cent": 54180,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 2,
+      "entradas": 52,
+      "importe_cent": 39940,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "17:10",
+      "sala": 3,
+      "entradas": 49,
+      "importe_cent": 24010,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 4,
+      "entradas": 89,
+      "importe_cent": 43610,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 2,
+      "entradas": 62,
+      "importe_cent": 30380,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 5,
+      "entradas": 82,
+      "importe_cent": 40180,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 1,
+      "entradas": 100,
+      "importe_cent": 49000,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 6,
+      "entradas": 46,
+      "importe_cent": 22540,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 3,
+      "entradas": 130,
+      "importe_cent": 63700,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 5,
+      "entradas": 84,
+      "importe_cent": 41160,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 2,
+      "entradas": 127,
+      "importe_cent": 62230,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 127,
+      "importe_cent": 62230,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 6,
+      "entradas": 86,
+      "importe_cent": 42140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 98,
+      "importe_cent": 48020,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:30",
+      "sala": 3,
+      "entradas": 59,
+      "importe_cent": 46040,
+      "cancelada": false
+     },
+     {
+      "hora": "16:30",
+      "sala": 4,
+      "entradas": 55,
+      "importe_cent": 43340,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 6,
+      "entradas": 57,
+      "importe_cent": 43920,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 5,
+      "entradas": 60,
+      "importe_cent": 46220,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 1,
+      "entradas": 27,
+      "importe_cent": 20700,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 2,
+      "entradas": 28,
+      "importe_cent": 21540,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 40420,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 5,
+      "entradas": 73,
+      "importe_cent": 58020,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 4,
+      "entradas": 35,
+      "importe_cent": 27640,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 6,
+      "entradas": 35,
+      "importe_cent": 27200,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 3,
+      "entradas": 49,
+      "importe_cent": 38300,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 1,
+      "entradas": 35,
+      "importe_cent": 27640,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:55",
+      "sala": 5,
+      "entradas": 30,
+      "importe_cent": 23660,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 44,
+      "importe_cent": 34540,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 6,
+      "entradas": 37,
+      "importe_cent": 28660,
+      "cancelada": false
+     },
+     {
+      "hora": "17:20",
+      "sala": 3,
+      "entradas": 68,
+      "importe_cent": 53160,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 1,
+      "entradas": 34,
+      "importe_cent": 26800,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 4,
+      "entradas": 68,
+      "importe_cent": 52060,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 4,
+      "entradas": 62,
+      "importe_cent": 48560,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 5,
+      "entradas": 73,
+      "importe_cent": 56040,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 6,
+      "entradas": 89,
+      "importe_cent": 69260,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 2,
+      "entradas": 40,
+      "importe_cent": 31400,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 3,
+      "entradas": 57,
+      "importe_cent": 45240,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 1,
+      "entradas": 54,
+      "importe_cent": 42280,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:25",
+      "sala": 3,
+      "entradas": 26,
+      "importe_cent": 19860,
+      "cancelada": false
+     },
+     {
+      "hora": "16:35",
+      "sala": 2,
+      "entradas": 36,
+      "importe_cent": 28040,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 4,
+      "entradas": 37,
+      "importe_cent": 28660,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 1,
+      "entradas": 50,
+      "importe_cent": 38700,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 5,
+      "entradas": 56,
+      "importe_cent": 42860,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 6,
+      "entradas": 49,
+      "importe_cent": 38960,
+      "cancelada": false
+     },
+     {
+      "hora": "18:30",
+      "sala": 6,
+      "entradas": 81,
+      "importe_cent": 63200,
+      "cancelada": false
+     },
+     {
+      "hora": "18:40",
+      "sala": 3,
+      "entradas": 56,
+      "importe_cent": 43300,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 2,
+      "entradas": 39,
+      "importe_cent": 30780,
+      "cancelada": false
+     },
+     {
+      "hora": "18:55",
+      "sala": 4,
+      "entradas": 36,
+      "importe_cent": 28480,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 1,
+      "entradas": 45,
+      "importe_cent": 35380,
+      "cancelada": false
+     },
+     {
+      "hora": "19:30",
+      "sala": 5,
+      "entradas": 64,
+      "importe_cent": 50460,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 2,
+      "entradas": 64,
+      "importe_cent": 50680,
+      "cancelada": false
+     },
+     {
+      "hora": "21:10",
+      "sala": 5,
+      "entradas": 79,
+      "importe_cent": 60640,
+      "cancelada": false
+     },
+     {
+      "hora": "21:20",
+      "sala": 6,
+      "entradas": 75,
+      "importe_cent": 58820,
+      "cancelada": false
+     },
+     {
+      "hora": "21:25",
+      "sala": 4,
+      "entradas": 73,
+      "importe_cent": 57800,
+      "cancelada": false
+     },
+     {
+      "hora": "21:35",
+      "sala": 1,
+      "entradas": 79,
+      "importe_cent": 61080,
+      "cancelada": false
+     },
+     {
+      "hora": "21:35",
+      "sala": 3,
+      "entradas": 84,
+      "importe_cent": 66820,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:00",
+      "sala": 6,
+      "entradas": 78,
+      "importe_cent": 61120,
+      "cancelada": false
+     },
+     {
+      "hora": "12:05",
+      "sala": 3,
+      "entradas": 98,
+      "importe_cent": 75060,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 2,
+      "entradas": 66,
+      "importe_cent": 50600,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 5,
+      "entradas": 81,
+      "importe_cent": 64080,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 1,
+      "entradas": 95,
+      "importe_cent": 74960,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 4,
+      "entradas": 54,
+      "importe_cent": 41620,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 62,
+      "importe_cent": 47680,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 2,
+      "entradas": 99,
+      "importe_cent": 76560,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 6,
+      "entradas": 86,
+      "importe_cent": 66520,
+      "cancelada": false
+     },
+     {
+      "hora": "17:50",
+      "sala": 3,
+      "entradas": 45,
+      "importe_cent": 34940,
+      "cancelada": false
+     },
+     {
+      "hora": "17:55",
+      "sala": 4,
+      "entradas": 96,
+      "importe_cent": 74700,
+      "cancelada": false
+     },
+     {
+      "hora": "17:55",
+      "sala": 5,
+      "entradas": 54,
+      "importe_cent": 41620,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 2,
+      "entradas": 59,
+      "importe_cent": 45380,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 5,
+      "entradas": 83,
+      "importe_cent": 65320,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 6,
+      "entradas": 63,
+      "importe_cent": 49180,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 126,
+      "importe_cent": 98140,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 4,
+      "entradas": 89,
+      "importe_cent": 68160,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 3,
+      "entradas": 64,
+      "importe_cent": 49580,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:15",
+      "sala": 3,
+      "entradas": 58,
+      "importe_cent": 44540,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 4,
+      "entradas": 52,
+      "importe_cent": 41040,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 1,
+      "entradas": 57,
+      "importe_cent": 43700,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 5,
+      "entradas": 63,
+      "importe_cent": 48740,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 2,
+      "entradas": 71,
+      "importe_cent": 54800,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 6,
+      "entradas": 43,
+      "importe_cent": 33700,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 2,
+      "entradas": 77,
+      "importe_cent": 60500,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 3,
+      "entradas": 66,
+      "importe_cent": 50820,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 1,
+      "entradas": 74,
+      "importe_cent": 57540,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 6,
+      "entradas": 35,
+      "importe_cent": 27860,
+      "cancelada": false
+     },
+     {
+      "hora": "17:50",
+      "sala": 4,
+      "entradas": 60,
+      "importe_cent": 46000,
+      "cancelada": false
+     },
+     {
+      "hora": "17:55",
+      "sala": 5,
+      "entradas": 31,
+      "importe_cent": 24720,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 3,
+      "entradas": 89,
+      "importe_cent": 70580,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 4,
+      "entradas": 70,
+      "importe_cent": 54840,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 6,
+      "entradas": 53,
+      "importe_cent": 42100,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 1,
+      "entradas": 76,
+      "importe_cent": 59660,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 5,
+      "entradas": 83,
+      "importe_cent": 63560,
+      "cancelada": false
+     },
+     {
+      "hora": "20:55",
+      "sala": 2,
+      "entradas": 80,
+      "importe_cent": 62580,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1850": {
+   "nombre": "Nimbo Los Olivos",
+   "panel": 2,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:35",
+      "sala": 4,
+      "entradas": 41,
+      "importe_cent": 29750,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 3,
+      "entradas": 41,
+      "importe_cent": 30190,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 1,
+      "entradas": 28,
+      "importe_cent": 20140,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 2,
+      "entradas": 21,
+      "importe_cent": 15490,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 2,
+      "entradas": 43,
+      "importe_cent": 31550,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 1,
+      "entradas": 49,
+      "importe_cent": 35850,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 3,
+      "entradas": 49,
+      "importe_cent": 35630,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 50,
+      "importe_cent": 37080,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:40",
+      "sala": 1,
+      "entradas": 64,
+      "importe_cent": 31360,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 4,
+      "entradas": 83,
+      "importe_cent": 40670,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 3,
+      "entradas": 62,
+      "importe_cent": 30380,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 2,
+      "entradas": 79,
+      "importe_cent": 38710,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 1,
+      "entradas": 133,
+      "importe_cent": 65170,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 2,
+      "entradas": 64,
+      "importe_cent": 31360,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 4,
+      "entradas": 107,
+      "importe_cent": 52430,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 3,
+      "entradas": 66,
+      "importe_cent": 32340,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:35",
+      "sala": 1,
+      "entradas": 34,
+      "importe_cent": 24440,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 4,
+      "entradas": 48,
+      "importe_cent": 35720,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 3,
+      "entradas": 45,
+      "importe_cent": 32470,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 2,
+      "entradas": 42,
+      "importe_cent": 30320,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 2,
+      "entradas": 42,
+      "importe_cent": 30980,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 4,
+      "entradas": 64,
+      "importe_cent": 46820,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 56,
+      "importe_cent": 40720,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 3,
+      "entradas": 42,
+      "importe_cent": 30320,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:30",
+      "sala": 1,
+      "entradas": 20,
+      "importe_cent": 14700,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 4,
+      "entradas": 39,
+      "importe_cent": 28610,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 2,
+      "entradas": 49,
+      "importe_cent": 36290,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 3,
+      "entradas": 43,
+      "importe_cent": 31990,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 3,
+      "entradas": 64,
+      "importe_cent": 47480,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 4,
+      "entradas": 70,
+      "importe_cent": 51120,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 1,
+      "entradas": 61,
+      "importe_cent": 43790,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 2,
+      "entradas": 71,
+      "importe_cent": 51690,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:00",
+      "sala": 2,
+      "entradas": 47,
+      "importe_cent": 33830,
+      "cancelada": false
+     },
+     {
+      "hora": "16:30",
+      "sala": 4,
+      "entradas": 28,
+      "importe_cent": 20580,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 3,
+      "entradas": 63,
+      "importe_cent": 46470,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 1,
+      "entradas": 26,
+      "importe_cent": 19000,
+      "cancelada": false
+     },
+     {
+      "hora": "18:35",
+      "sala": 2,
+      "entradas": 55,
+      "importe_cent": 40810,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 1,
+      "entradas": 45,
+      "importe_cent": 33350,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 3,
+      "entradas": 72,
+      "importe_cent": 52040,
+      "cancelada": false
+     },
+     {
+      "hora": "18:55",
+      "sala": 4,
+      "entradas": 76,
+      "importe_cent": 56740,
+      "cancelada": false
+     },
+     {
+      "hora": "21:05",
+      "sala": 3,
+      "entradas": 84,
+      "importe_cent": 61300,
+      "cancelada": false
+     },
+     {
+      "hora": "21:15",
+      "sala": 4,
+      "entradas": 47,
+      "importe_cent": 34270,
+      "cancelada": false
+     },
+     {
+      "hora": "21:25",
+      "sala": 2,
+      "entradas": 71,
+      "importe_cent": 51690,
+      "cancelada": false
+     },
+     {
+      "hora": "21:50",
+      "sala": 1,
+      "entradas": 72,
+      "importe_cent": 53800,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:10",
+      "sala": 3,
+      "entradas": 46,
+      "importe_cent": 33040,
+      "cancelada": false
+     },
+     {
+      "hora": "12:10",
+      "sala": 4,
+      "entradas": 55,
+      "importe_cent": 40150,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 1,
+      "entradas": 47,
+      "importe_cent": 34490,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 2,
+      "entradas": 77,
+      "importe_cent": 55550,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 3,
+      "entradas": 67,
+      "importe_cent": 48090,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 4,
+      "entradas": 77,
+      "importe_cent": 56210,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 2,
+      "entradas": 83,
+      "importe_cent": 60290,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 1,
+      "entradas": 64,
+      "importe_cent": 47260,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 4,
+      "entradas": 119,
+      "importe_cent": 86970,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 3,
+      "entradas": 110,
+      "importe_cent": 80520,
+      "cancelada": false
+     },
+     {
+      "hora": "20:25",
+      "sala": 1,
+      "entradas": 73,
+      "importe_cent": 54150,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 2,
+      "entradas": 112,
+      "importe_cent": 82760,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:25",
+      "sala": 1,
+      "entradas": 40,
+      "importe_cent": 28960,
+      "cancelada": false
+     },
+     {
+      "hora": "12:25",
+      "sala": 2,
+      "entradas": 59,
+      "importe_cent": 42210,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 3,
+      "entradas": 50,
+      "importe_cent": 36420,
+      "cancelada": false
+     },
+     {
+      "hora": "12:35",
+      "sala": 4,
+      "entradas": 86,
+      "importe_cent": 62880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 1,
+      "entradas": 34,
+      "importe_cent": 25320,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 4,
+      "entradas": 65,
+      "importe_cent": 48270,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 2,
+      "entradas": 69,
+      "importe_cent": 50770,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 3,
+      "entradas": 57,
+      "importe_cent": 42390,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 3,
+      "entradas": 69,
+      "importe_cent": 51430,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 2,
+      "entradas": 94,
+      "importe_cent": 67880,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 1,
+      "entradas": 61,
+      "importe_cent": 45330,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 87,
+      "importe_cent": 63890,
+      "cancelada": false
+     }
+    ]
+   }
+  },
+  "BQ-1964": {
+   "nombre": "Nimbo Alameda",
+   "panel": 1,
+   "dias": {
+    "2026-11-23": [
+     {
+      "hora": "16:35",
+      "sala": 3,
+      "entradas": 48,
+      "importe_cent": 40340,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 7,
+      "entradas": 27,
+      "importe_cent": 22760,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 1,
+      "entradas": 44,
+      "importe_cent": 36740,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 2,
+      "entradas": 28,
+      "importe_cent": 23440,
+      "cancelada": false
+     },
+     {
+      "hora": "16:55",
+      "sala": 6,
+      "entradas": 38,
+      "importe_cent": 32220,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 5,
+      "entradas": 28,
+      "importe_cent": 23660,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 4,
+      "entradas": 62,
+      "importe_cent": 51400,
+      "cancelada": false
+     },
+     {
+      "hora": "19:50",
+      "sala": 7,
+      "entradas": 69,
+      "importe_cent": 57260,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 3,
+      "entradas": 76,
+      "importe_cent": 63560,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 5,
+      "entradas": 44,
+      "importe_cent": 36740,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 6,
+      "entradas": 71,
+      "importe_cent": 60820,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 1,
+      "entradas": 44,
+      "importe_cent": 37400,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 42820,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 52,
+      "importe_cent": 43280,
+      "cancelada": false
+     }
+    ],
+    "2026-11-24": [
+     {
+      "hora": "16:35",
+      "sala": 6,
+      "entradas": 96,
+      "importe_cent": 47040,
+      "cancelada": false
+     },
+     {
+      "hora": "16:40",
+      "sala": 3,
+      "entradas": 94,
+      "importe_cent": 46060,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 7,
+      "entradas": 89,
+      "importe_cent": 43610,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 4,
+      "entradas": 44,
+      "importe_cent": 21560,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 58,
+      "importe_cent": 28420,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 24990,
+      "cancelada": false
+     },
+     {
+      "hora": "17:45",
+      "sala": 5,
+      "entradas": 45,
+      "importe_cent": 22050,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 3,
+      "entradas": 78,
+      "importe_cent": 38220,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 2,
+      "entradas": 69,
+      "importe_cent": 33810,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 6,
+      "entradas": 123,
+      "importe_cent": 60270,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 5,
+      "entradas": 88,
+      "importe_cent": 43120,
+      "cancelada": false
+     },
+     {
+      "hora": "20:30",
+      "sala": 7,
+      "entradas": 127,
+      "importe_cent": 62230,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 1,
+      "entradas": 83,
+      "importe_cent": 40670,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 4,
+      "entradas": 134,
+      "importe_cent": 65660,
+      "cancelada": false
+     }
+    ],
+    "2026-11-25": [
+     {
+      "hora": "16:35",
+      "sala": 6,
+      "entradas": 48,
+      "importe_cent": 39900,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 3,
+      "entradas": 40,
+      "importe_cent": 33580,
+      "cancelada": false
+     },
+     {
+      "hora": "16:45",
+      "sala": 5,
+      "entradas": 45,
+      "importe_cent": 37640,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 7,
+      "entradas": 46,
+      "importe_cent": 38100,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 4,
+      "entradas": 47,
+      "importe_cent": 39880,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 41,
+      "importe_cent": 34040,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 2,
+      "entradas": 41,
+      "importe_cent": 34920,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 4,
+      "entradas": 64,
+      "importe_cent": 53420,
+      "cancelada": false
+     },
+     {
+      "hora": "20:00",
+      "sala": 3,
+      "entradas": 61,
+      "importe_cent": 50720,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 1,
+      "entradas": 62,
+      "importe_cent": 52280,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 5,
+      "entradas": 42,
+      "importe_cent": 35820,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 6,
+      "entradas": 76,
+      "importe_cent": 64660,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 2,
+      "entradas": 51,
+      "importe_cent": 42600,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 7,
+      "entradas": 74,
+      "importe_cent": 62860,
+      "cancelada": false
+     }
+    ],
+    "2026-11-26": [
+     {
+      "hora": "16:45",
+      "sala": 2,
+      "entradas": 48,
+      "importe_cent": 40340,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 4,
+      "entradas": 37,
+      "importe_cent": 30880,
+      "cancelada": false
+     },
+     {
+      "hora": "16:50",
+      "sala": 7,
+      "entradas": 60,
+      "importe_cent": 49600,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 6,
+      "entradas": 69,
+      "importe_cent": 58580,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 3,
+      "entradas": 43,
+      "importe_cent": 36280,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 74,
+      "importe_cent": 61540,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 5,
+      "entradas": 39,
+      "importe_cent": 32460,
+      "cancelada": false
+     },
+     {
+      "hora": "19:45",
+      "sala": 1,
+      "entradas": 40,
+      "importe_cent": 34020,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 2,
+      "entradas": 86,
+      "importe_cent": 71900,
+      "cancelada": false
+     },
+     {
+      "hora": "19:55",
+      "sala": 3,
+      "entradas": 78,
+      "importe_cent": 64920,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 5,
+      "entradas": 64,
+      "importe_cent": 54740,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 6,
+      "entradas": 46,
+      "importe_cent": 38980,
+      "cancelada": false
+     },
+     {
+      "hora": "20:35",
+      "sala": 7,
+      "entradas": 102,
+      "importe_cent": 84760,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 4,
+      "entradas": 57,
+      "importe_cent": 47780,
+      "cancelada": false
+     }
+    ],
+    "2026-11-27": [
+     {
+      "hora": "16:05",
+      "sala": 4,
+      "entradas": 62,
+      "importe_cent": 52500,
+      "cancelada": false
+     },
+     {
+      "hora": "16:05",
+      "sala": 5,
+      "entradas": 68,
+      "importe_cent": 57020,
+      "cancelada": false
+     },
+     {
+      "hora": "16:15",
+      "sala": 1,
+      "entradas": 31,
+      "importe_cent": 26140,
+      "cancelada": false
+     },
+     {
+      "hora": "16:15",
+      "sala": 3,
+      "entradas": 58,
+      "importe_cent": 48020,
+      "cancelada": false
+     },
+     {
+      "hora": "16:20",
+      "sala": 2,
+      "entradas": 30,
+      "importe_cent": 25460,
+      "cancelada": false
+     },
+     {
+      "hora": "16:20",
+      "sala": 7,
+      "entradas": 68,
+      "importe_cent": 58120,
+      "cancelada": false
+     },
+     {
+      "hora": "16:30",
+      "sala": 6,
+      "entradas": 54,
+      "importe_cent": 45300,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 5,
+      "entradas": 44,
+      "importe_cent": 37400,
+      "cancelada": false
+     },
+     {
+      "hora": "18:45",
+      "sala": 6,
+      "entradas": 63,
+      "importe_cent": 53180,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 4,
+      "entradas": 61,
+      "importe_cent": 51160,
+      "cancelada": false
+     },
+     {
+      "hora": "19:05",
+      "sala": 7,
+      "entradas": 73,
+      "importe_cent": 60640,
+      "cancelada": false
+     },
+     {
+      "hora": "19:15",
+      "sala": 1,
+      "entradas": 55,
+      "importe_cent": 46200,
+      "cancelada": false
+     },
+     {
+      "hora": "19:15",
+      "sala": 3,
+      "entradas": 62,
+      "importe_cent": 51400,
+      "cancelada": false
+     },
+     {
+      "hora": "19:25",
+      "sala": 2,
+      "entradas": 70,
+      "importe_cent": 57940,
+      "cancelada": false
+     },
+     {
+      "hora": "21:00",
+      "sala": 2,
+      "entradas": 48,
+      "importe_cent": 41000,
+      "cancelada": false
+     },
+     {
+      "hora": "21:25",
+      "sala": 1,
+      "entradas": 93,
+      "importe_cent": 76880,
+      "cancelada": false
+     },
+     {
+      "hora": "21:25",
+      "sala": 6,
+      "entradas": 78,
+      "importe_cent": 65800,
+      "cancelada": false
+     },
+     {
+      "hora": "21:40",
+      "sala": 4,
+      "entradas": 87,
+      "importe_cent": 74340,
+      "cancelada": false
+     },
+     {
+      "hora": "21:40",
+      "sala": 5,
+      "entradas": 47,
+      "importe_cent": 39660,
+      "cancelada": false
+     },
+     {
+      "hora": "21:45",
+      "sala": 3,
+      "entradas": 62,
+      "importe_cent": 52060,
+      "cancelada": false
+     },
+     {
+      "hora": "21:50",
+      "sala": 7,
+      "entradas": 81,
+      "importe_cent": 68500,
+      "cancelada": false
+     }
+    ],
+    "2026-11-28": [
+     {
+      "hora": "12:00",
+      "sala": 1,
+      "entradas": 95,
+      "importe_cent": 80660,
+      "cancelada": false
+     },
+     {
+      "hora": "12:00",
+      "sala": 6,
+      "entradas": 54,
+      "importe_cent": 45300,
+      "cancelada": false
+     },
+     {
+      "hora": "12:00",
+      "sala": 7,
+      "entradas": 80,
+      "importe_cent": 66500,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 4,
+      "entradas": 59,
+      "importe_cent": 50020,
+      "cancelada": false
+     },
+     {
+      "hora": "12:15",
+      "sala": 5,
+      "entradas": 46,
+      "importe_cent": 38540,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 3,
+      "entradas": 52,
+      "importe_cent": 43500,
+      "cancelada": false
+     },
+     {
+      "hora": "12:40",
+      "sala": 2,
+      "entradas": 112,
+      "importe_cent": 95300,
+      "cancelada": false
+     },
+     {
+      "hora": "17:05",
+      "sala": 2,
+      "entradas": 44,
+      "importe_cent": 36300,
+      "cancelada": false
+     },
+     {
+      "hora": "17:10",
+      "sala": 1,
+      "entradas": 80,
+      "importe_cent": 68480,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 6,
+      "entradas": 65,
+      "importe_cent": 53660,
+      "cancelada": true
+     },
+     {
+      "hora": "17:30",
+      "sala": 5,
+      "entradas": 43,
+      "importe_cent": 36500,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 7,
+      "entradas": 88,
+      "importe_cent": 74140,
+      "cancelada": false
+     },
+     {
+      "hora": "17:50",
+      "sala": 4,
+      "entradas": 86,
+      "importe_cent": 71680,
+      "cancelada": false
+     },
+     {
+      "hora": "18:00",
+      "sala": 3,
+      "entradas": 99,
+      "importe_cent": 82500,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 2,
+      "entradas": 102,
+      "importe_cent": 84760,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 3,
+      "entradas": 113,
+      "importe_cent": 94000,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 1,
+      "entradas": 118,
+      "importe_cent": 98940,
+      "cancelada": false
+     },
+     {
+      "hora": "20:15",
+      "sala": 4,
+      "entradas": 131,
+      "importe_cent": 109100,
+      "cancelada": false
+     },
+     {
+      "hora": "20:20",
+      "sala": 6,
+      "entradas": 92,
+      "importe_cent": 76860,
+      "cancelada": false
+     },
+     {
+      "hora": "20:40",
+      "sala": 7,
+      "entradas": 144,
+      "importe_cent": 121900,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 5,
+      "entradas": 87,
+      "importe_cent": 74120,
+      "cancelada": false
+     }
+    ],
+    "2026-11-29": [
+     {
+      "hora": "12:00",
+      "sala": 3,
+      "entradas": 58,
+      "importe_cent": 48460,
+      "cancelada": false
+     },
+     {
+      "hora": "12:20",
+      "sala": 2,
+      "entradas": 92,
+      "importe_cent": 78620,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 1,
+      "entradas": 93,
+      "importe_cent": 78860,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 4,
+      "entradas": 72,
+      "importe_cent": 60840,
+      "cancelada": false
+     },
+     {
+      "hora": "12:30",
+      "sala": 7,
+      "entradas": 91,
+      "importe_cent": 77280,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 5,
+      "entradas": 56,
+      "importe_cent": 46220,
+      "cancelada": false
+     },
+     {
+      "hora": "12:45",
+      "sala": 6,
+      "entradas": 59,
+      "importe_cent": 48920,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 2,
+      "entradas": 63,
+      "importe_cent": 52520,
+      "cancelada": false
+     },
+     {
+      "hora": "17:00",
+      "sala": 3,
+      "entradas": 70,
+      "importe_cent": 59700,
+      "cancelada": false
+     },
+     {
+      "hora": "17:15",
+      "sala": 1,
+      "entradas": 86,
+      "importe_cent": 73220,
+      "cancelada": false
+     },
+     {
+      "hora": "17:25",
+      "sala": 7,
+      "entradas": 83,
+      "importe_cent": 68980,
+      "cancelada": false
+     },
+     {
+      "hora": "17:30",
+      "sala": 6,
+      "entradas": 59,
+      "importe_cent": 48920,
+      "cancelada": false
+     },
+     {
+      "hora": "17:35",
+      "sala": 4,
+      "entradas": 64,
+      "importe_cent": 53640,
+      "cancelada": false
+     },
+     {
+      "hora": "17:40",
+      "sala": 5,
+      "entradas": 71,
+      "importe_cent": 59060,
+      "cancelada": false
+     },
+     {
+      "hora": "20:05",
+      "sala": 6,
+      "entradas": 77,
+      "importe_cent": 64240,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 1,
+      "entradas": 55,
+      "importe_cent": 45540,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 3,
+      "entradas": 74,
+      "importe_cent": 61100,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 4,
+      "entradas": 57,
+      "importe_cent": 47560,
+      "cancelada": false
+     },
+     {
+      "hora": "20:10",
+      "sala": 5,
+      "entradas": 101,
+      "importe_cent": 83860,
+      "cancelada": false
+     },
+     {
+      "hora": "20:45",
+      "sala": 7,
+      "entradas": 54,
+      "importe_cent": 45960,
+      "cancelada": false
+     },
+     {
+      "hora": "20:50",
+      "sala": 2,
+      "entradas": 82,
+      "importe_cent": 68520,
+      "cancelada": false
+     }
+    ]
+   }
+  }
+ }
+}
