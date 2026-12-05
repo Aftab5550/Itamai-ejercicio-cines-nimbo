@@ -19,18 +19,27 @@ Es la tercera vez este mes que el robot se rompe de forma parecida.
 
 ## Parte 2 · La petición que elegiste
 
-**Elijo (escribe solo una letra: A, B o C):**
+**Elijo (escribe solo una letra: A, B o C):** A
 
 **Por qué esta (3–5 líneas):**
+Lo más prioritario es que las cifras del informe sean fiables y cuadren con la realidad de caja. El correo de Administración avisa de que el descuadre viene de hace semanas y que dirección ya preguntó por ello el viernes; después del informe erróneo del 16 de noviembre, no podemos permitirnos seguir enviando datos incorrectos. Además, tanto B como C dependen directamente de estos números: analizar el coste real de una promoción o enseñar gráficos al comité con ventas infladas llevaría a malas decisiones.
 
 **Por qué no las otras dos (una línea cada una):**
+- **B:** Sin corregir antes las ventas netas, el análisis de lo que cuesta realmente el Martes Nimbo podría basarse en datos desviados si alguna sesión cancelada cae en martes.
+- **C:** Presentar un informe más visual en el comité del jueves con totales que contradicen el cierre de Administración dañaría aún más la credibilidad.
 
 **Qué has construido y cómo has comprobado que está bien:**
+En `robot.py`, dentro de `download_day()`, he añadido la lectura de los campos `id="entradas-reembolsadas"` e `id="reembolsos"` de la tabla resumen de Butaquia mediante `read_field()`. Cuando existen en la página, los convierto y los resto de las entradas y los ingresos brutos (redondeando los euros a 2 decimales) antes de guardar los valores netos en la tabla `sales` de SQLite, sin necesidad de modificar `schema.sql` ni `report.py`.
 
-**Si has elegido B: ¿qué significa para ti «lo que cuesta»? (una frase):**
+Para comprobarlo, primero localicé en Butaquia las cuatro sesiones canceladas de la semana (en Nimbo Puerto, Nimbo Arenal y Nimbo Alameda) y verifiqué que sumaban exactamente la diferencia detectada (255 entradas y 2.185,80 €). Después ejecuté `python3 run.py` y contrasté `salida/informe_semanal.txt` cine por cine contra el cierre de Administración: los 10 cines y el total (66.909 entradas y 511.043,00 €) cuadran al céntimo.
+
+**Si has elegido B: ¿qué significa para ti «lo que cuesta»? (una frase):** N/A
 
 **Qué queda pendiente:**
-
+- Verificar que los 3 cines con la nueva plantilla HTML (Ribera, Plaza Nueva y Los Olivos) usan los mismos `id` cuando se produzca una cancelación allí, ya que esta semana no tuvieron ninguna.
+- Confirmar con Administración si necesitan reprocesar y reenviar los informes de las semanas anteriores afectadas.
+- En una siguiente iteración, guardar ventas brutas y reembolsos en columnas separadas en `schema.sql` para no perder trazabilidad.
+- Una vez estabilizados los datos, abordar las peticiones B y C.
 
 ## Parte 3 · Una idea de producto (5–10 líneas)
 
