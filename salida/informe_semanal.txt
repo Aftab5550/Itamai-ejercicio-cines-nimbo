@@ -4,17 +4,17 @@ Semana del lunes 23 al domingo 29 de noviembre de 2026
 Cine                  Entradas        Ingresos
 ----------------------------------------------
 Nimbo Centro             8.850     71.306,10 €
-Nimbo Puerto             6.554     48.356,60 €
+Nimbo Puerto             6.506     47.975,00 €
 Nimbo Estación           7.391     57.718,30 €
 Nimbo Ribera             5.343     38.171,80 €
-Nimbo Arenal             9.649     80.368,50 €
+Nimbo Arenal             9.507     79.100,90 €
 Nimbo Las Lomas          4.752     32.646,60 €
 Nimbo Plaza Nueva        6.047     45.841,90 €
 Nimbo Torreón            6.377     46.563,80 €
 Nimbo Los Olivos         4.157     28.846,70 €
-Nimbo Alameda            8.044     63.408,50 €
+Nimbo Alameda            7.979     62.871,90 €
 ----------------------------------------------
-TOTAL                   67.164    513.228,80 €
+TOTAL                   66.909    511.043,00 €
 
 
 MARTES NIMBO · martes 24 de noviembre, todas las entradas a 4,90 €
