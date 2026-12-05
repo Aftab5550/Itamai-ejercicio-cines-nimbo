@@ -43,14 +43,13 @@ Para comprobarlo, primero localicé en Butaquia las cuatro sesiones canceladas d
 
 ## Parte 3 · Una idea de producto (5–10 líneas)
 
-**Para quién:**
+**Para quién:** Dirección general y los gerentes de cada uno de los 10 cines.
 
-**Qué problema le resuelve:**
+**Qué problema le resuelve:** El informe semanal en texto solo ofrece una foto aislada de siete días en forma de tablas, lo que dificulta ver tendencias, comparar semanas entre sí o detectar rápido qué cines rinden mejor o peor sin revisar varios correos anteriores.
 
-**La versión más pequeña que harías primero:**
+**La versión más pequeña que harías primero:** Un panel visual sencillo (por ejemplo, una página HTML generada automáticamente cada lunes desde `cines.db`) sin modelos predictivos ni módulos avanzados todavía. Mostraría entradas e ingresos netos por día, semana y mes de cada cine, con una comparativa directa entre cines y frente a la semana anterior.
 
-**Cómo sabrías que ha funcionado:**
-
+**Cómo sabrías que ha funcionado:** Si dirección lo utiliza directamente en el comité de los jueves en lugar del `.txt`, si la mayoría de los gerentes lo consultan cada lunes durante el primer mes y si dejan de pedir por correo comparativas manuales o gráficos puntuales.
 
 ## Notas
 
